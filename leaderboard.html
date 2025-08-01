@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Leaderboard - Fundraising Interns</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body onload="loadLeaderboard()">
+  <div class="hero">
+    <div class="glass-card leaderboard-card">
+      <h1>🏆 Leaderboard</h1>
+      <p style="color: #d8b4fe; margin-bottom: 20px;">Top Interns & Donations</p>
+
+      <table class="leaderboard-table">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Intern Name</th>
+            <th>Referral Code</th>
+            <th>Donations (₹)</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboard-body">
+          <!-- Filled dynamically via script.js -->
+        </tbody>
+      </table>
+
+      <button style="margin-top: 30px;" onclick="window.location.href='dashboard.html'">
+        ← Back to Dashboard
+      </button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard - Fundraising Intern</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body onload="loadUserData()">
+  <div class="logout-btn-container">
+  <button class="logout-btn" onclick="window.location.href='index.html'">🚪 Logout</button>
+</div>
+
+  <div class="hero full-dashboard">
+    
+    <!-- Header Section -->
+    <div class="dashboard-header">
+      <h1>👋 Welcome, <span id="name">Intern</span>!</h1>
+      <p><strong>Referral Code:</strong> <span id="referral">yourcode2025</span></p>
+    </div>
+
+    <!-- Stat Cards -->
+    <div class="dashboard-stats">
+      <div class="card">
+        <h2>Total Donations</h2>
+        <p>₹<span id="donations">4250</span></p>
+      </div>
+      <div class="card">
+        <h2>Level</h2>
+        <p>Silver</p>
+      </div>
+      <div class="card">
+        <h2>Next Reward</h2>
+        <p>🎉 Special Gift / Swags at ₹5000</p>
+      </div>
+    </div>
+
+    <!-- Rewards Section -->
+    <div class="dashboard-rewards">
+      <h2>🎁 Rewards You've Unlocked</h2>
+      <ul>
+        <li>✅ 🎽 T-Shirt - Unlocked at ₹1000</li>
+        <li>✅ 🏅 Badge - Unlocked at ₹3000</li>
+        <li>🔒 🎉 Special Gift / Swags - Unlocks at ₹5000</li>
+      </ul>
+    </div>
+
+    <!-- Footer Section -->
+    <div class="dashboard-footer">
+      <button onclick="window.location.href='leaderboard.html'">🏆 View Leaderboard</button>
+    </div>
+
+  </div>
+</body>
+</html>
